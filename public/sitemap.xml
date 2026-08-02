@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://fazendaaguavida.com.br/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://fazendaaguavida.com.br/casamentos</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fazendaaguavida.com.br/retiros</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fazendaaguavida.com.br/eventos</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fazendaaguavida.com.br/hospedagem</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fazendaaguavida.com.br/localizacao</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fazendaaguavida.com.br/politica-de-privacidade</loc>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://fazendaaguavida.com.br/politica-de-cookies</loc>
+    <priority>0.3</priority>
+  </url>
+</urlset>

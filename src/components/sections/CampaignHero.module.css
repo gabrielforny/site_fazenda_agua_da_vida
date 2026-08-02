@@ -1,0 +1,69 @@
+.hero {
+  position: relative;
+  min-height: 60vh;
+  display: flex;
+  align-items: flex-end;
+  color: #fff;
+  overflow: hidden;
+}
+
+.imageWrapper {
+  position: absolute;
+  inset: 0;
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(20, 38, 30, 0.45) 0%,
+    rgba(20, 38, 30, 0.92) 100%
+  );
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  padding-block: var(--space-2xl);
+  max-width: 680px;
+}
+
+.breadcrumb {
+  display: inline-block;
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-size: var(--font-size-sm);
+  margin-bottom: var(--space-md);
+}
+
+.breadcrumb:hover {
+  text-decoration: underline;
+}
+
+.title {
+  color: #fff;
+  font-size: var(--font-size-3xl);
+  margin-bottom: var(--space-md);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.description {
+  font-size: var(--font-size-lg);
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: var(--space-xl);
+  max-width: 56ch;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 600px) {
+  .title {
+    font-size: var(--font-size-2xl);
+  }
+}

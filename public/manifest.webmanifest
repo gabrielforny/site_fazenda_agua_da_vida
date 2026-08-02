@@ -1,0 +1,20 @@
+{
+  "name": "Espaço Água da Vida",
+  "short_name": "Água da Vida",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf6ee",
+  "theme_color": "#2b2018",
+  "icons": [
+    {
+      "src": "/favicon/favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

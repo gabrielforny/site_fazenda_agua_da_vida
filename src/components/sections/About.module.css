@@ -1,0 +1,28 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-2xl);
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.textCol p {
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-md);
+  font-size: var(--font-size-base);
+}
+
+.textCol p:last-of-type {
+  margin-bottom: 0;
+}
+
+@media (max-width: 899px) {
+  .textCol {
+    text-align: center;
+  }
+}
